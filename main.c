@@ -5,7 +5,7 @@ int main()
 {
     float a, b;
     float resultado;
-    int opcao;
+    char *usr_op;
     
     printf("Calculadora Simples\n");
     printf("=========================\n");
@@ -15,15 +15,23 @@ int main()
     printf("3. Multiplicação\n");
     printf("4. Divisão\n");
     printf("5. Percentagem\n");
+    printf("0. SAIR\n");
     printf("=========================\n");
-    scanf("%d", &opcao);
+    scanf("%s", usr_op);
+    int opcao = validate_str(usr_op);
 
     while(1)
     {
+        if (opcao == 0){
+            printf("Saindo...");
+            return (0);
+        }
+
         if (opcao < 1 || opcao > 5) {
-            printf("Opção inválida! Por favor, escolha uma opção entre 1 e 5.\n");
+            printf("Opção inválida! Por favor, escolha uma opção entre 0 e 5.\n");
             printf("Digite a opção novamente: ");
-            scanf("%d", &opcao);
+            scanf("%s", usr_op);
+            opcao = validate_str(usr_op);
             continue; // Volta para o início do loop para solicitar a opção novamente;
         }
         else {

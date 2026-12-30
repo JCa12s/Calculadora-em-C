@@ -1,6 +1,7 @@
-Objectivos:
-- Receber os numeros no terminal e devolver o resultado.
+Objectivos a serem resolvidos:
 - Evoluir de acordo com os conhecimentos em C (implementar novas funções de calculos).
+- Criar uma strcuct para guardar a sequancia de numeros a serem operacionados.
+- Validar cada imput com uma fuçao.
 
 Implementações:
 1. Operações aritméticas:
@@ -8,5 +9,18 @@ Implementações:
 - Subtração.
 - Multiplicação.
 - Divisão.
-2. Implementação de funções para cada função.
+
+2. Implementação de funções para cada operação.
+ Adição:
+    Função adição implementada com sucesso.
+
+
 3. Implementação de calculo de percentagem.
+
+
+4. Excetions:
+- Dá um problemão se passa um caractere ou ma string envez de um numero
+    Resolvido.
+    Solução: Criar uma funçao que valide se a string é valida
+
+- 
